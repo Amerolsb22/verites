@@ -1,0 +1,23 @@
+/** @type {import('next').NextConfig} */
+const nextConfig = {
+  reactStrictMode: true,
+  async rewrites() {
+    return [
+      {
+        source: "/api/v1/:path*",
+        destination: "http://localhost:8000/api/v1/:path*", // Proxy to FastAPI with versioning
+      },
+      // Keep the old API route for backward compatibility if needed
+      {
+        source: "/api/:path*",
+        destination: "http://localhost:8000/api/:path*",
+      }
+    ];
+  },
+  // Optional: Add images domain if you're using external images
+  images: {
+    domains: ['localhost'], // Add other domains if needed
+  },
+};
+
+module.exports = nextConfig;

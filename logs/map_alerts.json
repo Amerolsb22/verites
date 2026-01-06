@@ -1,0 +1,32 @@
+[
+  {
+    "lat": 25.276987,
+    "lng": 55.296249,
+    "region": "middle_east",
+    "country": "MENA",
+    "timestamp": "2025-06-10T18:20:00Z",
+    "title": "Oil prices surge after OPEC cuts",
+    "certainty": 88,
+    "warning": "\u26a0\ufe0f Possibly Manipulative",
+    "impact": {
+      "oil": "\ud83d\udd3c",
+      "stocks": "\ud83d\udd3d"
+    },
+    "url": "https://news.com/opec"
+  },
+  {
+    "lat": 50.8503,
+    "lng": 4.3517,
+    "region": "europe",
+    "country": "EUROPE",
+    "timestamp": "2025-06-10T19:00:00Z",
+    "title": "ECB signals rate hike pause",
+    "certainty": 91,
+    "warning": "\u26a0\ufe0f Possibly Manipulative",
+    "impact": {
+      "gold": "\ud83d\udd3c",
+      "crypto": "\ud83d\udd3d"
+    },
+    "url": "https://news.com/ecb"
+  }
+]

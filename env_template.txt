@@ -1,0 +1,116 @@
+# ================================
+# Veritas AI News Platform - Environment Configuration
+# ================================
+# Copy this file to .env and fill in your actual API keys and settings
+
+# =============
+# REQUIRED APIs
+# =============
+
+# NewsAPI.org API Key - Get from: https://newsapi.org/register
+NEWS_API_KEY=your_newsapi_key_here
+
+# OpenAI API Key - Get from: https://platform.openai.com/api-keys
+OPENAI_API_KEY=your_openai_api_key_here
+
+# ===================
+# AI CONFIGURATION
+# ===================
+
+# OpenAI Model to use (gpt-4o, gpt-4-turbo, gpt-3.5-turbo)
+MODEL_NAME=gpt-4o
+
+# Maximum tokens for AI responses
+MAX_TOKENS=1000
+
+# AI response temperature (0.0 = deterministic, 1.0 = creative)
+TEMPERATURE=0.3
+
+# ===================
+# APPLICATION SETTINGS
+# ===================
+
+# Debug mode (true/false)
+DEBUG=false
+
+# ===================
+# LOGGING CONFIGURATION
+# ===================
+
+# Path for memory logs (AI analysis history)
+MEMORY_LOG_PATH=logs/memory_log.jsonl
+
+# Path for credibility database
+CREDIBILITY_DB_PATH=logs/credibility_db.json
+
+# Path for impact events logging
+EVENT_LOG_PATH=logs/impact_events.jsonl
+
+# ===================
+# FEATURE FLAGS
+# ===================
+
+# Enable credibility tracking (true/false)
+ENABLE_CREDIBILITY_TRACKER=true
+
+# Enable multilingual analysis (true/false)
+ENABLE_MULTILINGUAL_ANALYSIS=true
+
+# Enable event impact logging (true/false)
+ENABLE_EVENT_IMPACT_LOGGING=true
+
+# ===================
+# OPTIONAL: DATABASE
+# ===================
+
+# If you want to use a database instead of files
+# DATABASE_URL=postgresql://user:password@localhost/veritas_db
+# REDIS_URL=redis://localhost:6379
+
+# ===================
+# LOGGING SETTINGS (PHASE 1)
+# ===================
+
+# Log level: DEBUG, INFO, WARNING, ERROR, CRITICAL
+LOG_LEVEL=INFO
+
+# Enable JSON structured logging (true/false)
+LOG_JSON=false
+
+# ===================
+# SECURITY & CORS (PHASE 1)
+# ===================
+
+# CORS allowed origins (comma-separated, NO WILDCARDS in production)
+# Default "*" is development-only. For production, specify domains:
+CORS_ORIGINS=*
+
+# ===================
+# RATE LIMITING (PHASE 1 - REQUIRED)
+# ===================
+
+# Default rate limit for all endpoints (format: "100/minute")
+RATE_LIMIT_DEFAULT=100/minute
+
+# Rate limit for AI analysis endpoints (format: "20/minute")
+RATE_LIMIT_AI=20/minute
+
+# ===================
+# OPENAI BUDGET CONTROLS (PHASE 1 - REQUIRED)
+# ===================
+
+# Daily token budget across all OpenAI API calls
+OPENAI_DAILY_TOKEN_BUDGET=200000
+
+# Maximum tokens allowed per single OpenAI request
+OPENAI_MAX_TOKENS_PER_REQUEST=2000
+
+# Maximum OpenAI API requests per minute
+OPENAI_MAX_REQUESTS_PER_MINUTE=60
+
+# ===================
+# NEWSAPI SETTINGS (PHASE 1)
+# ===================
+
+# Cache TTL for NewsAPI responses in seconds (0 = disabled)
+NEWS_CACHE_TTL_SECONDS=60
